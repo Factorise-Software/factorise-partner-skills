@@ -137,6 +137,8 @@ Blocking the account in Factorise is what really ends its access.
 ## About the docs
 
 The Factorise docs are for customers and partners only, so they aren't part of this plugin.
+Claude works from the docs of the current Factorise release, never from those of a version
+that isn't out yet.
 Claude asks before it downloads them, and says what will happen: your own browser opens the
 download on docs.factorise-suite.com, and you sign in there as you always do. You can also
 download the file yourself and tell Claude when it's in your Downloads folder. After two
