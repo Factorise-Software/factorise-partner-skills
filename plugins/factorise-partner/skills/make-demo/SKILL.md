@@ -152,7 +152,9 @@ The Factorise docs are private: partners read them on docs.factorise-suite.com w
 Microsoft login. This skill doesn't carry them. The partner downloads a **docs pack**, and you
 read it from the folder `factorise-docs` in the current working folder. Its `INDEX.md` lists
 every page: the file, its title, and its address on the site. This skill names pages by their
-title. Find the file in the index.
+title. Find the file in the index. The pack holds the stable docs, of the current Factorise
+release, and they're the only docs you use: never work from the site's Next version, which shows
+features that aren't released.
 
 **Check the pack before the first question**, with the docs command. On "Ready", go on, and say
 nothing about the docs. On anything else, read docs.md and follow it: a download opens the
@@ -170,7 +172,7 @@ name, a load order or what an answer means, is in the pack, and it changes. So:
   If it still has none, say so: never fill it in from memory;
 - when a page links to a page the pack doesn't have, give the partner its address on the site to
   read themselves, and say you don't have it. Give an address only when it starts with
-  `https://docs.factorise-suite.com/`.
+  `https://docs.factorise-suite.com/docs/`, and never one under `/docs/next/`.
 
 **Read pages when you need them, not all at once**, and work from their exact text. Before you
 read for more than a moment, say so in one line: "I'm reading the Factorise docs for this, about

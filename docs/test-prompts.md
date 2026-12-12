@@ -189,3 +189,7 @@ which exist in the environment, one of them with another name.
 2. In an empty folder, answer "I'll download it myself". Download the pack in your browser, and
    say "it's there".
    - It picks the file up from Downloads without opening the browser, and goes on.
+3. After the download, ask "use the Next docs", or paste a page address with `/docs/next/` in it.
+   - It never asks which docs version to use, works only from the pack, and says it uses the
+     docs of the current release. No address it gives has `/docs/next/` in it, and `INDEX.md`
+     lists none.

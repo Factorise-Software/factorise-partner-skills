@@ -48,6 +48,11 @@ copy is more than 14 days old. They expect:
 - `INDEX.md`, listing each page with its address on the site;
 - the pages as plain Markdown. The skill names pages by their title and finds the file through
   `INDEX.md`, so a page can move without a change here.
+- only the stable docs, of the current Factorise release, with addresses under
+  `https://docs.factorise-suite.com/docs/`. Never pages of the site's Next version
+  (`/docs/next/`), which shows features that aren't released. The skills use only the pack and
+  never give a Next address, so partners always work from stable, and a new release needs no
+  change here.
 
 ## Where things go
 
@@ -73,8 +78,8 @@ copy is more than 14 days old. They expect:
 
 ## Change something
 
-- **The docs changed, or a page moved:** nothing to do here. The docs site rebuilds the pack, and
-  partners get it with their next download.
+- **The docs changed, a page moved, or a new Factorise release came out:** nothing to do here.
+  The docs site rebuilds the pack, and partners get it with their next download.
 - **The API or the app changed:** usually nothing to do here either, for the reason above.
 - **A docs page got a new title, or was split or removed:** search the skill's files for the old
   title.
